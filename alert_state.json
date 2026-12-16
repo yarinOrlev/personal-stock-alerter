@@ -36,8 +36,8 @@
     "signal": "MODERATE_BUY"
   },
   "MSFT": {
-    "date": "2026-12-11",
-    "signal": "MODERATE_BUY"
+    "date": "2026-12-15",
+    "signal": "PREMIUM_BUY"
   },
   "NVDA": {
     "date": "2026-11-17",
@@ -64,7 +64,7 @@
     "signal": "MODERATE_BUY"
   },
   "VTV": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "signal": "MODERATE_BUY"
   }
 }
