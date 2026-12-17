@@ -1,14 +1,14 @@
 {
   "AAPL": {
-    "date": "2026-12-11",
+    "date": "2026-12-16",
     "signal": "MODERATE_BUY"
   },
   "AMZN": {
-    "date": "2026-12-10",
-    "signal": "MODERATE_BUY"
+    "date": "2026-12-16",
+    "signal": "STRONG_BUY"
   },
   "ANET": {
-    "date": "2026-12-11",
+    "date": "2026-12-16",
     "signal": "MODERATE_BUY"
   },
   "AVGO": {
@@ -24,8 +24,8 @@
     "signal": "PREMIUM_BUY"
   },
   "LLY": {
-    "date": "2026-12-04",
-    "signal": "MODERATE_BUY"
+    "date": "2026-12-16",
+    "signal": "STRONG_BUY"
   },
   "MA": {
     "date": "2026-11-23",
@@ -36,7 +36,7 @@
     "signal": "MODERATE_BUY"
   },
   "MSFT": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "signal": "PREMIUM_BUY"
   },
   "NVDA": {
@@ -64,7 +64,7 @@
     "signal": "MODERATE_BUY"
   },
   "VTV": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "signal": "MODERATE_BUY"
   }
 }
