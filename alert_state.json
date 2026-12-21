@@ -1,7 +1,7 @@
 {
   "AAPL": {
-    "date": "2026-12-17",
-    "signal": "STRONG_BUY"
+    "date": "2026-12-18",
+    "signal": "MODERATE_BUY"
   },
   "AMZN": {
     "date": "2026-12-16",
@@ -24,8 +24,8 @@
     "signal": "PREMIUM_BUY"
   },
   "LLY": {
-    "date": "2026-12-17",
-    "signal": "MODERATE_BUY"
+    "date": "2026-12-18",
+    "signal": "STRONG_BUY"
   },
   "MA": {
     "date": "2026-11-23",
@@ -36,8 +36,8 @@
     "signal": "MODERATE_BUY"
   },
   "MSFT": {
-    "date": "2026-12-17",
-    "signal": "PREMIUM_BUY"
+    "date": "2026-12-18",
+    "signal": "MODERATE_BUY"
   },
   "NVDA": {
     "date": "2026-11-17",
